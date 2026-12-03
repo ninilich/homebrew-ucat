@@ -5,21 +5,21 @@
 class Ucat < Formula
   desc "Declarative management of Databricks Unity Catalog managed tables from YAML"
   homepage "https://github.com/ninilich/ucat"
-  version "1.0.0"
+  version "1.1.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ninilich/ucat/releases/download/v1.0.0/ucat_darwin_amd64.tar.gz"
-      sha256 "c242e2af30659953ab91c1f57048df871ba75e7f5dcf07738c69be7785721327"
+      url "https://github.com/ninilich/ucat/releases/download/v1.1.0/ucat_darwin_amd64.tar.gz"
+      sha256 "f427e2372a9735f843336a7b01b14f854d1d989275dd7e0fc96fcd4e46e9eb15"
 
       define_method(:install) do
         bin.install "ucat"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ninilich/ucat/releases/download/v1.0.0/ucat_darwin_arm64.tar.gz"
-      sha256 "498edcc0f85fa224e71d4caf93fc951f650e40c1b1bb3251dc75d77da81d5aea"
+      url "https://github.com/ninilich/ucat/releases/download/v1.1.0/ucat_darwin_arm64.tar.gz"
+      sha256 "c7807f763c3309c6e401203fa53b2d864adf37cf9982588b3ae9556b543ed5bf"
 
       define_method(:install) do
         bin.install "ucat"
@@ -29,15 +29,15 @@ class Ucat < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ninilich/ucat/releases/download/v1.0.0/ucat_linux_amd64.tar.gz"
-      sha256 "77729b7c8f2f79a0ee71b95ee9da374dc56fe3d33449597da11fcc77eb279813"
+      url "https://github.com/ninilich/ucat/releases/download/v1.1.0/ucat_linux_amd64.tar.gz"
+      sha256 "b5973977e83b3698e5df30c55adb1119787dddfec000fb91de949bb32d7b15f7"
       define_method(:install) do
         bin.install "ucat"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ninilich/ucat/releases/download/v1.0.0/ucat_linux_arm64.tar.gz"
-      sha256 "b13b0c664b3a3e0f9db76239637108aad7fce8ccc9c65d95984e08595f40287d"
+      url "https://github.com/ninilich/ucat/releases/download/v1.1.0/ucat_linux_arm64.tar.gz"
+      sha256 "d6d2d23dfc9d2aace9577ebd170a6e033d0c938b2c64f5d443652dba63b6a798"
       define_method(:install) do
         bin.install "ucat"
       end
